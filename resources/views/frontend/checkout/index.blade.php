@@ -5,7 +5,7 @@
 @section('content')
     @include('frontend.partials.flash')
 
-    <section class="mx-auto max-w-7xl px-4 lg:px-8 py-12 grid lg:grid-cols-[1fr_380px] gap-10">
+    <section class="mx-auto  px-4 lg:px-8 py-12 grid lg:grid-cols-[1fr_380px] gap-10">
         <div>
             <h1 class="font-display text-4xl mb-8">Checkout</h1>
 

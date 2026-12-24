@@ -3,7 +3,7 @@
         Free shipping on orders above &#8377;2,999 &middot; Festive collection now live
     </div>
 
-    <div class="mx-auto max-w-7xl px-4 lg:px-8">
+    <div class="mx-auto  px-4 lg:px-8">
         <div class="flex h-20 items-center justify-between gap-6">
             <a href="{{ route('frontend.home') }}" class="flex items-baseline gap-1">
                 <span class="font-display text-3xl font-bold text-wine">SareeInfo</span>
