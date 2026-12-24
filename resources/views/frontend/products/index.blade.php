@@ -5,13 +5,13 @@
 @section('content')
     @include('frontend.partials.flash')
 
-    <section class="mx-auto max-w-7xl px-4 lg:px-8 py-10">
+    <section class="mx-auto  px-4 lg:px-8 py-10">
         <p class="text-xs tracking-[0.3em] uppercase text-gold mb-2">Shop all</p>
         <h1 class="font-display text-4xl md:text-5xl">Our Saree Boutique</h1>
         <p class="text-sm text-muted-fg mt-2">{{ $products->total() }} weaves &middot; Free shipping above &#8377;2,999</p>
     </section>
 
-    <section class="mx-auto max-w-7xl px-4 lg:px-8 pb-20 grid lg:grid-cols-[260px_1fr] gap-8">
+    <section class="mx-auto  px-4 lg:px-8 pb-20 grid lg:grid-cols-[260px_1fr] gap-8">
         <aside>
             <div class="rounded-2xl bg-white border border-border shadow-soft overflow-hidden">
                 <div class="px-5 py-4 border-b border-border bg-muted/40">

@@ -5,7 +5,7 @@
 @section('content')
     @include('frontend.partials.flash')
 
-    <section class="mx-auto max-w-7xl px-4 lg:px-8 py-12">
+    <section class="mx-auto  px-4 lg:px-8 py-12">
         <div class="flex items-center justify-between mb-8">
             <h1 class="font-display text-4xl">Wishlist</h1>
             <a href="{{ route('frontend.products.index') }}" class="btn-outline">Shop</a>

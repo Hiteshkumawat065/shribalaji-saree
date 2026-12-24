@@ -5,13 +5,13 @@
 @section('content')
     @include('frontend.partials.flash')
 
-    <nav class="mx-auto max-w-7xl px-4 lg:px-8 pt-6 text-xs text-muted-fg">
+    <nav class="mx-auto  px-4 lg:px-8 pt-6 text-xs text-muted-fg">
         <a href="{{ route('frontend.home') }}" class="hover:text-wine">Home</a> /
         <a href="{{ route('frontend.blog.index') }}" class="hover:text-wine">Blog</a> /
         <span class="text-wine">{{ $post->title }}</span>
     </nav>
 
-    <section class="mx-auto max-w-7xl px-4 lg:px-8 py-8 grid lg:grid-cols-[1fr_320px] gap-10">
+    <section class="mx-auto  px-4 lg:px-8 py-8 grid lg:grid-cols-[1fr_320px] gap-10">
         <article>
             <div class="aspect-[16/9] rounded-3xl overflow-hidden bg-muted shadow-luxe mb-8">
                 @if($post->featured_image)

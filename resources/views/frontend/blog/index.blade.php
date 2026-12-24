@@ -5,13 +5,13 @@
 @section('content')
     @include('frontend.partials.flash')
 
-    <section class="mx-auto max-w-7xl px-4 lg:px-8 py-10">
+    <section class="mx-auto  px-4 lg:px-8 py-10">
         <p class="text-xs tracking-[0.3em] uppercase text-gold mb-2">Journal</p>
         <h1 class="font-display text-4xl md:text-5xl">Fashion Journal</h1>
         <p class="text-sm text-muted-fg mt-2">Trends, styling tips, and saree stories.</p>
     </section>
 
-    <section class="mx-auto max-w-7xl px-4 lg:px-8 pb-20">
+    <section class="mx-auto  px-4 lg:px-8 pb-20">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
             <div class="flex flex-wrap gap-2">
                 <a href="{{ route('frontend.blog.index') }}" class="px-4 py-2 rounded-full text-sm {{ request('category') ? 'border border-border' : 'bg-wine text-cream' }}">All</a>
