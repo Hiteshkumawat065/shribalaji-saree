@@ -5,13 +5,13 @@
 @section('content')
     @include('frontend.partials.flash')
 
-    <nav class="mx-auto max-w-7xl px-4 lg:px-8 pt-6 text-xs text-muted-fg">
+    <nav class="mx-auto  px-4 lg:px-8 pt-6 text-xs text-muted-fg">
         <a href="{{ route('frontend.home') }}" class="hover:text-wine">Home</a> /
         <a href="{{ route('frontend.products.index') }}" class="hover:text-wine">Sarees</a> /
         <span class="text-wine">{{ $product->name }}</span>
     </nav>
 
-    <section class="mx-auto max-w-7xl px-4 lg:px-8 py-8 grid lg:grid-cols-2 gap-10">
+    <section class="mx-auto  px-4 lg:px-8 py-8 grid lg:grid-cols-2 gap-10">
         <div>
             @php
                 $mainImage = !empty($product->image_path)
@@ -91,7 +91,7 @@
         </div>
     </section>
 
-    <section class="mx-auto max-w-7xl px-4 lg:px-8 py-12 grid lg:grid-cols-[1fr_380px] gap-8">
+    <section class="mx-auto  px-4 lg:px-8 py-12 grid lg:grid-cols-[1fr_380px] gap-8">
         <div>
             <h2 class="font-display text-3xl mb-6">Customer Reviews</h2>
 
@@ -146,7 +146,7 @@
     </section>
 
     @if(!empty($relatedProducts) && $relatedProducts->count())
-        <section class="mx-auto max-w-7xl px-4 lg:px-8 pb-20">
+        <section class="mx-auto  px-4 lg:px-8 pb-20">
             <div class="flex items-end justify-between mb-8">
                 <h2 class="font-display text-3xl">Related Sarees</h2>
                 <a href="{{ route('frontend.products.index') }}" class="text-sm font-medium story-link">View all &rarr;</a>

@@ -1,5 +1,5 @@
 <footer class="site-footer bg-charcoal mt-24">
-    <div class="mx-auto max-w-7xl px-4 lg:px-8 py-16 grid gap-12 md:grid-cols-2 lg:grid-cols-5">
+    <div class="mx-auto  px-4 lg:px-8 py-16 grid gap-12 md:grid-cols-2 lg:grid-cols-5">
         <div class="lg:col-span-2">
             <div class="flex items-baseline gap-1">
                 <span class="font-display text-3xl font-bold text-gold">SareeInfo</span>
@@ -52,7 +52,7 @@
     </div>
 
     <div class="border-t footer-divider">
-        <div class="mx-auto max-w-7xl px-4 lg:px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs footer-dim">
+        <div class="mx-auto  px-4 lg:px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs footer-dim">
             <div class="flex flex-wrap gap-x-6 gap-y-2">
                 <span>shribalajio782@gmail.com</span>
                 <span>+91 98289 99904</span>

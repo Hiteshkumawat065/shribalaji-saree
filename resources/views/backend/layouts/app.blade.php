@@ -9,6 +9,7 @@
       <title>@yield('title', 'Admin') · {{ config('app.name', 'Saree Info') }}</title>
         <!-- Custom fonts for this template-->
         <link href="{{ asset('css/fonts-googleapis.css') }}" rel="stylesheet">
+            
         <!-- AdminLTE CSS -->
         <link rel="stylesheet" href="{{ asset('backend/admin-lte/dist/css/adminlte.min.css') }}">
         <link rel="stylesheet" href="{{ asset('backend/admin-lte/plugins/fontawesome-free/css/all.min.css') }}">
@@ -23,6 +24,7 @@
 
          <!-- SweetAlert2 CSS (optional) -->
         <link rel="stylesheet" href="{{ asset('backend/css/sweetalert2.min.css') }}">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
         
     </head>
     

@@ -6,6 +6,9 @@
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', 'SareeInfo — Premium Indian Sarees')</title>
     <meta name="description" content="@yield('meta_description', 'Discover handpicked Banarasi, Kanjivaram silk, bridal and designer sarees.')">
+    
+
+    <link rel="icon" href="{{ asset('frontend/images/favicon-img.png') }}" sizes="32x32" type="image/png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

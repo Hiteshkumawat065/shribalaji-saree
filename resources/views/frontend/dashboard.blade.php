@@ -26,7 +26,7 @@
     {{-- HERO --}}
     <section class="relative overflow-hidden">
         <div class="absolute inset-0 bg-gradient-blush" aria-hidden="true"></div>
-        <div class="mx-auto max-w-7xl px-4 lg:px-8 py-12 lg:py-20 grid lg:grid-cols-2 gap-10 items-center relative">
+        <div class="mx-auto  px-4 lg:px-8 py-12 lg:py-20 grid lg:grid-cols-2 gap-10 items-center relative">
             <div class="space-y-7 animate-fade-up">
                 <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass shadow-soft">
                     @include('frontend.partials.icon', ['name' => 'sparkles', 'class' => 'w-3.5 h-3.5 text-gold'])
@@ -83,7 +83,7 @@
 
     {{-- TRUST --}}
     <section class="border-y border-border bg-card">
-        <div class="mx-auto max-w-7xl px-4 lg:px-8 py-6 grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div class="mx-auto  px-4 lg:px-8 py-6 grid grid-cols-2 md:grid-cols-4 gap-6">
             @foreach([
                 ['icon' => 'truck', 'title' => 'Free Shipping', 'subtitle' => 'On orders above &#8377;2,999'],
                 ['icon' => 'shield-check', 'title' => 'Authentic Weaves', 'subtitle' => 'Direct from artisans'],
@@ -104,7 +104,7 @@
     </section>
 
     {{-- CATEGORIES --}}
-    <section class="mx-auto max-w-7xl px-4 lg:px-8 py-20">
+    <section class="mx-auto  px-4 lg:px-8 py-20">
         <div class="flex items-end justify-between mb-10">
             <div>
                 <p class="text-xs tracking-[0.3em] uppercase text-gold mb-2">Shop by Weave</p>
@@ -135,7 +135,7 @@
 
     {{-- THE HERITAGE EDIT --}}
     <section class="bg-gradient-blush py-20">
-        <div class="mx-auto max-w-7xl px-4 lg:px-8">
+        <div class="mx-auto  px-4 lg:px-8">
             <div class="text-center mb-12">
                 <p class="text-xs tracking-[0.3em] uppercase text-gold mb-2">Bestsellers</p>
                 <h2 class="font-display text-4xl md:text-5xl">The Heritage Edit</h2>
@@ -165,7 +165,7 @@
     </section>
 
     {{-- TRENDING BANNERS --}}
-    <section class="mx-auto max-w-7xl px-4 lg:px-8 py-20 grid md:grid-cols-2 gap-6">
+    <section class="mx-auto  px-4 lg:px-8 py-20 grid md:grid-cols-2 gap-6">
         <div class="group relative h-[420px] rounded-3xl overflow-hidden shadow-luxe">
             <img src="{{ asset('frontend/images/banner-festive.jpg') }}" alt="Diwali Drapes" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" loading="lazy">
             <div class="absolute inset-0 banner-overlay-wine"></div>
@@ -196,7 +196,7 @@
 
     {{-- LIMITED OFFER --}}
     <section class="bg-gradient-wine text-cream py-12">
-        <div class="mx-auto max-w-7xl px-4 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+        <div class="mx-auto  px-4 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
             <div>
                 <p class="text-xs tracking-[0.3em] uppercase text-gold-soft">Limited Time</p>
                 <h3 class="font-display text-3xl md:text-4xl mt-1">Up to 30% off the Festive Edit</h3>
@@ -214,7 +214,7 @@
     </section>
 
     {{-- FROM OUR PATRONS --}}
-    <section class="mx-auto max-w-7xl px-4 lg:px-8 py-20">
+    <section class="mx-auto  px-4 lg:px-8 py-20">
         <div class="text-center mb-12">
             <p class="text-xs tracking-[0.3em] uppercase text-gold mb-2">Love Letters</p>
             <h2 class="font-display text-4xl md:text-5xl">From Our Patrons</h2>
@@ -261,7 +261,7 @@
     </section>
 
     {{-- INSTAGRAM --}}
-    <section class="mx-auto max-w-7xl px-4 lg:px-8 pb-20">
+    <section class="mx-auto  px-4 lg:px-8 pb-20">
         <div class="text-center mb-10">
             <p class="text-xs tracking-[0.3em] uppercase text-gold mb-2">@saaheli.couture</p>
             <h2 class="font-display text-4xl md:text-5xl">Styled by You</h2>
@@ -279,7 +279,7 @@
     </section>
 
     {{-- NEWSLETTER --}}
-    <section class="mx-auto max-w-7xl px-4 lg:px-8 pb-20">
+    <section class="mx-auto  px-4 lg:px-8 pb-20">
         <div class="relative overflow-hidden rounded-3xl bg-gradient-luxe text-cream p-10 md:p-16 text-center shadow-luxe">
             <div class="absolute -top-20 -right-20 w-80 h-80 bg-gold/20 blur-3xl rounded-full" aria-hidden="true"></div>
             <div class="absolute -bottom-20 -left-20 w-80 h-80 bg-blush/20 blur-3xl rounded-full" aria-hidden="true"></div>

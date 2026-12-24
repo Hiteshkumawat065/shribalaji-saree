@@ -5,7 +5,7 @@
 @section('content')
     @include('frontend.partials.flash')
 
-    <section class="mx-auto max-w-7xl px-4 lg:px-8 py-12 grid lg:grid-cols-2 gap-10">
+    <section class="mx-auto  px-4 lg:px-8 py-12 grid lg:grid-cols-2 gap-10">
         <div>
             <p class="text-xs tracking-[0.3em] uppercase text-gold mb-2">Get in touch</p>
             <h1 class="font-display text-4xl md:text-5xl mb-3">Contact Us</h1>
